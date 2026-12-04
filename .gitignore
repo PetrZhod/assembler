@@ -6,10 +6,13 @@ venv/
 build/
 dist/
 *.egg-info/
-*.bin
-*.xml
-*.svg
 .coverage
 .mypy_cache/
 .idea/
 .vscode/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
