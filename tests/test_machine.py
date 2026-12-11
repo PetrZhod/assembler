@@ -6,9 +6,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from assembler import parse_source  # noqa: E402
-from machine import Machine  # noqa: E402
-from machine_code import decode_instruction, encode_program  # noqa: E402
+from assembler import parse_source
+from machine import Machine
+from machine_code import decode_instruction, encode_program
 
 
 class MachineTests(unittest.TestCase):
