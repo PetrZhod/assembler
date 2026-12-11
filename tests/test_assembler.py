@@ -6,8 +6,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from assembler import AssemblyError, format_program, parse_source  # noqa: E402
-from machine_code import encode_program, format_bytes  # noqa: E402
+from assembler import AssemblyError, format_program, parse_source
+from machine_code import encode_program, format_bytes
 
 
 class AssemblerTests(unittest.TestCase):
